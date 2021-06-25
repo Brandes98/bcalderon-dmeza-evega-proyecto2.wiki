@@ -9,7 +9,7 @@
 
 
 * Se logra el movimiento de los jugadores a través del mapa utilizando los botones del computador así mismo como la implementación de programación orientada a objetos, archivos Json, uso de sockets hasta cierto punto debido a un error inesperado del sistema “host” donde se ve que el mismo computador corta la conexión con el servidor, mejor conocido como el error WinError [10053] Se ha anulado una conexión establecida por el software en su equipo host, y la manipulación de “sprites” y archivos de sonido, así como el uso de un escenario que da la sensación de interminable, el uso de threads para la manipulación del server y la implementación de los choques con sprites.
-https://raw.githubusercontent.com/Brandes98/bcalderon-dmeza-evega-proyecto2/main/assets/p3.png
+https://github.com/Brandes98/bcalderon-dmeza-evega-proyecto2/blob/main/p3.png
 * No obstante, no se logra:
 * La resta de puntos fuera de la pista, así como lograr subir de nivel, la implementación de “sockets” debido al error mencionado anteriormente, el guardado de partida de manera completa, así como reiniciarla y el pausado.
 
