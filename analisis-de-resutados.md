@@ -16,6 +16,5 @@ https://raw.githubusercontent.com/Brandes98/bcalderon-dmeza-evega-proyecto2/main
 *https://raw.githubusercontent.com/Brandes98/bcalderon-dmeza-evega-proyecto2/main/assets/deathpike_racer.py – C__Users_User_PycharmProjects_pythonProject_conexiones.py 24_6_2021 18_52_35
 * https://raw.githubusercontent.com/Brandes98/bcalderon-dmeza-evega-proyecto2/main/assets/pythonProject1 – C__Users_User_PycharmProjects_pythonProject_Servidor.py 23_6_2021 04_30_05
 * No se logra la explosión al colisionar vehículos ni que se dispare de los vehículos, así como colisiones de rebote con los mismos, tampoco se logro crear una cantidad ilimitadas de obstáculos y de vehículos “dummies” en el nivel.
-*  *https://raw.githubusercontent.com/Brandes98/bcalderon-dmeza-evega-proyecto2/main/assets/python - ConnectionAbortedError_ [WinError 10053] An established connection was aborted by the software in your host machine - Stack Overflow - Google Chrome 24_6_2021 18_33_09
-*  
+*  https://github.com/Brandes98/bcalderon-dmeza-evega-proyecto2/blob/main/python%20-%20ConnectionAbortedError_%20%5BWinError%2010053%5D%20An%20established%20connection%20was%20aborted%20by%20the%20software%20in%20your%20host%20machine%20-%20Stack%20Overflow%20-%20Google%20Chrome%2024_6_2021%2018_33_09.png
 * No se logro implementar el cambio de niveles para el juego
