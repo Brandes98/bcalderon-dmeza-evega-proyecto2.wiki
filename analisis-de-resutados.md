@@ -14,7 +14,6 @@ https://github.com/Brandes98/bcalderon-dmeza-evega-proyecto2/blob/main/p3.png
 * La resta de puntos fuera de la pista, así como lograr subir de nivel, la implementación de “sockets” debido al error mencionado anteriormente, el guardado de partida de manera completa, así como reiniciarla y el pausado.
 
 *https://github.com/Brandes98/bcalderon-dmeza-evega-proyecto2/blob/main/deathpike_racer.py%20%E2%80%93%20C__Users_User_PycharmProjects_pythonProject_conexiones.py%2024_6_2021%2018_52_35.png
-* https://raw.githubusercontent.com/Brandes98/bcalderon-dmeza-evega-proyecto2/main/assets/pythonProject1 – C__Users_User_PycharmProjects_pythonProject_Servidor.py 23_6_2021 04_30_05
-* No se logra la explosión al colisionar vehículos ni que se dispare de los vehículos, así como colisiones de rebote con los mismos, tampoco se logro crear una cantidad ilimitadas de obstáculos y de vehículos “dummies” en el nivel.
+* https://github.com/Brandes98/bcalderon-dmeza-evega-proyecto2/blob/main/pythonProject1%20%E2%80%93%20C__Users_User_PycharmProjects_pythonProject_Servidor.py%2023_6_2021%2004_30_05.png* No se logra la explosión al colisionar vehículos ni que se dispare de los vehículos, así como colisiones de rebote con los mismos, tampoco se logro crear una cantidad ilimitadas de obstáculos y de vehículos “dummies” en el nivel.
 *  https://github.com/Brandes98/bcalderon-dmeza-evega-proyecto2/blob/main/python%20-%20ConnectionAbortedError_%20%5BWinError%2010053%5D%20An%20established%20connection%20was%20aborted%20by%20the%20software%20in%20your%20host%20machine%20-%20Stack%20Overflow%20-%20Google%20Chrome%2024_6_2021%2018_33_09.png
 * No se logro implementar el cambio de niveles para el juego
