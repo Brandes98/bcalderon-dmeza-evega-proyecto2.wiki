@@ -24,14 +24,14 @@ Semestre1 2021
 
 
                                        
-Contenidos
-Introducción___________________________________________________página 3.
-Descripción del problema ________________________________________página 4.
-Análisis de resultados____________________________________________página 5.
-Bitácora de actividades __________________________________________ página 6.
-Estadística de tiempo ___________________________________________ página 9.
-Conclusión personal ____________________________________________página 10.
-Trabajos citados________________________________________________página 11.
+* Contenidos
+* Introducción___________________________________________________pagina 3.
+* Descripción del problema ________________________________________página 4.
+* Análisis de resultados____________________________________________página 5.
+* Bitácora de actividades __________________________________________ página 6.
+* Estadística de tiempo ___________________________________________ página 9.
+* Conclusión personal ____________________________________________página 10.
+* Trabajos citados________________________________________________página 11.
 
 
 
@@ -124,15 +124,15 @@ Se convoca a los integrantes el día jueves 24 de junio a las 12 m.d para el mon
 Duración 1 hora y 43 minutos
 
 
-Tabla de tiempos 
-Análisis de requerimientos	12 horas
-Diseño de la aplicación 	20 horas
-Investigación total	80 horas entre todos los integrantes
-programación	40 horas entre todos los integrantes
-Documentación interna	5 horas
-Pruebas	2 hora
-Elaboración del documento 	3 horas
-total	226 horas
+* Tabla de tiempos 
+* Análisis de requerimientos	12 horas
+* Diseño de la aplicación 	20 horas
+* Investigación total	        80 horas entre todos los integrantes
+* programación	                40 horas entre todos los integrantes
+* Documentación interna	        5 horas
+* Pruebas	                2 hora
+* Elaboración del documento 	3 horas
+* total	                       157 horas
 
 
 
