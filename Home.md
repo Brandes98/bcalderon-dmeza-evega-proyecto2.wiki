@@ -1,20 +1,20 @@
-Welcome to the bcalderon-dmeza-evega-proyecto2 wiki!
-Proyecto Il de taller de programación
 
-Profesor:  Dr. Antonio González Torres
+* Proyecto Il de taller de programación
 
-Curso: Taller de programación
+*  Profesor:  Dr. Antonio González Torres
 
-Integrantes
+*  Curso: Taller de programación
 
-Brandon Calderón Cubero
-2021019600
+*  Integrantes
 
-Dylan Meza Marín
-2021577352
+*  Brandon Calderón Cubero
+*  2021019600
 
-Eder Vega Suazo
-2021067844
+*  Dylan Meza Marín
+*  2021577352
+
+* Eder Vega Suazo
+* 2021067844
 
 
 
